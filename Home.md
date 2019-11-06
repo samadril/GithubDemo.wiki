@@ -1,4 +1,4 @@
-Welcome to the GithubDemo wiki!
+Welcome to the Github Demo wiki!
 ===============================
 
 
